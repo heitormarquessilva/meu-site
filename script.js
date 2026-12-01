@@ -3,6 +3,30 @@
 (function () {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
+  // 0. Título principal aparecendo palavra por palavra
+  var titulo = document.querySelector('.hero h1');
+  if (titulo) {
+    var ordem = 0;
+    (function separar(no) {
+      Array.prototype.slice.call(no.childNodes).forEach(function (filho) {
+        if (filho.nodeType === 1) { separar(filho); return; }
+        if (filho.nodeType !== 3) return;
+        var pedacos = filho.textContent.split(/(\s+)/);
+        var frag = document.createDocumentFragment();
+        pedacos.forEach(function (p) {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          var w = document.createElement('span');
+          w.className = 'palavra';
+          w.style.animationDelay = (ordem++ * 0.09) + 's';
+          w.textContent = p;
+          frag.appendChild(w);
+        });
+        no.replaceChild(frag, filho);
+      });
+    })(titulo);
+  }
+
   // 1. Busca do Google "digitando" no topo
   var q = document.querySelector('.serp .q');
   var resultados = document.querySelectorAll('.serp li');
