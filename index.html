@@ -17,13 +17,13 @@
 <meta property="og:image:alt" content="Heitor Silva Sites: seu negócio já é bem avaliado, falta ser encontrado">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://heitorsilva.com.br/">
-<meta name="theme-color" content="#14213D">
+<meta name="theme-color" content="#F7F3EC">
 <link rel="icon" href="logo/logo-icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo/logo-icone-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,178 +47,136 @@
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.2-.2-.2-.4-.3z"/></symbol></svg>
+<canvas id="campo" aria-hidden="true"></canvas>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.2-.2-.2-.4-.3z"/></symbol>
-</svg>
-
-<nav aria-label="Principal">
-  <div class="wrap">
-    <a href="#" class="logo" translate="no"><img src="logo/logo-icone.svg" alt="" width="40" height="40">Heitor Silva Sites</a>
-    <ul>
-      <li><a href="#exemplos">Exemplos</a></li>
-      <li><a href="#como">Como funciona</a></li>
-      <li><a href="#sobre">Sobre mim</a></li>
-      <li><a href="#orcamento">Orçamento</a></li>
-    </ul>
-  </div>
-</nav>
+<nav aria-label="Principal"><div class="wrap">
+  <a class="logo" href="#" translate="no"><img src="logo/logo-icone.svg" alt="" width="46" height="46">Heitor Silva Sites</a>
+  <ul><li><a href="#exemplos">Exemplos</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#orcamento">Orçamento</a></li></ul>
+</div></nav>
 
 <main id="conteudo">
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <h1>Seu negócio já <span class="nw">é bem avaliado.</span> <span class="nw">Falta ser</span> encontrado.</h1>
-      <p>Eu crio sites para negócios de Belo Horizonte. Quem procura no Google te acha e chama no seu WhatsApp.</p>
-      <div class="ctas">
-        <a class="btn" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Quero%20saber%20mais%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Conversar no WhatsApp</a>
-        <a class="btn plain" href="#exemplos">Ver sites que eu fiz</a>
-      </div>
-      <p class="garantia">Você vê uma prévia do seu site antes de decidir.</p>
-    </div>
-
-    <figure>
-      <div class="serp">
-        <div class="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>veterinário na pampulha</div>
-        <ol>
-          <li><b>Clínica veterinária</b><small>4,8 de nota, 783 avaliações</small><span class="chip no">Sem site</span></li>
-          <li><b>Clínica e pet shop</b><small>4,8 de nota, 776 avaliações</small><span class="chip no">Sem site</span></li>
-          <li><b>Clínica veterinária</b><small>4,6 de nota, 734 avaliações</small><span class="chip no">Sem site</span></li>
-        </ol>
-      </div>
-      <figcaption class="serp-cap">Casos reais do meu levantamento no Google Maps. Nomes omitidos.</figcaption>
-    </figure>
+<header class="wrap topo">
+  <div>
+    <h1>Seu negócio já <span class="nw">é bem avaliado.</span> <span class="nw">Falta ser</span> encontrado.</h1>
+    <p>Eu crio sites para negócios de Belo Horizonte. Quem procura no Google te acha e chama no seu WhatsApp.</p>
+    <div class="acoes"><a class="btn" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Quero%20saber%20mais%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Conversar no WhatsApp</a><a class="link" href="#exemplos">Ver sites que eu fiz</a></div>
   </div>
+  <div class="forma" data-forma="pino"></div>
 </header>
 
-<section class="data" aria-labelledby="dados">
-  <div class="wrap">
+<section class="numero" aria-labelledby="dados-n dados"><div class="wrap">
+  <div class="par">
+    <div class="forma" data-forma="numero"><span class="reserva" id="dados-n">73%</span></div>
     <div>
-      <h2 id="dados">Ter site ainda é raro. Quem tem, sai na frente.</h2>
-      <p class="lead">Na Pampulha, 73% dos dentistas e 77% das oficinas não têm site próprio. Quando o cliente compara opções no Google, o negócio com site passa mais confiança e é o mais fácil de escolher.</p>
-      <ul class="gains">
-        <li><b>Mais confiança:</b> o cliente vê seus serviços, fotos e endereço antes de chamar</li>
-        <li><b>Destaque na busca:</b> você aparece com site enquanto o concorrente aparece sem</li>
-        <li><b>Contato na hora:</b> um toque e ele já está no seu WhatsApp</li>
-      </ul>
-    </div>
-    <div>
-      <ul class="bars">
-        <li>Salões de beleza<span class="t"><span class="f" style="width:97%"></span></span><span class="n">97%</span></li>
-        <li>Oficinas<span class="t"><span class="f" style="width:77%"></span></span><span class="n">77%</span></li>
-        <li>Dentistas<span class="t"><span class="f" style="width:73%"></span></span><span class="n">73%</span></li>
-        <li>Marmorarias<span class="t"><span class="f" style="width:70%"></span></span><span class="n">70%</span></li>
-        <li>Clínicas de estética<span class="t"><span class="f" style="width:67%"></span></span><span class="n">67%</span></li>
-        <li>Chaveiros<span class="t"><span class="f" style="width:67%"></span></span><span class="n">67%</span></li>
-        <li>Psicólogos<span class="t"><span class="f" style="width:60%"></span></span><span class="n">60%</span></li>
-        <li>Fisioterapia<span class="t"><span class="f" style="width:52%"></span></span><span class="n">52%</span></li>
-        <li>Veterinários<span class="t"><span class="f" style="width:47%"></span></span><span class="n">47%</span></li>
-      </ul>
-      <p class="src">Porcentagem de negócios sem site próprio em cada categoria. Levantamento próprio no Google Maps, cerca de 30 negócios por categoria, 2026. Atendo todos esses e qualquer outro comércio.</p>
+      <h2 id="dados">dos dentistas da Pampulha não têm site.</h2>
+      <p>Quando o cliente compara opções no Google, o negócio com site passa mais confiança e é o mais fácil de escolher. <span class="destaque">Achei uma clínica veterinária com 783 avaliações e nenhum site.</span></p>
     </div>
   </div>
-</section>
+  <ul class="lista">
+    <li><b>97%</b><span>Salões de beleza</span></li>
+    <li><b>77%</b><span>Oficinas</span></li>
+    <li><b>70%</b><span>Marmorarias</span></li>
+    <li><b>67%</b><span>Clínicas de estética</span></li>
+    <li><b>67%</b><span>Chaveiros</span></li>
+    <li><b>60%</b><span>Psicólogos</span></li>
+    <li><b>52%</b><span>Fisioterapia</span></li>
+    <li><b>47%</b><span>Veterinários</span></li>
+  </ul>
+  <p class="nota">Porcentagem de negócios sem site próprio em cada categoria. Levantamento próprio no Google Maps, cerca de 30 negócios por categoria, 2026. Atendo todos esses e qualquer outro comércio.</p>
+</div></section>
 
-<section class="work" id="exemplos" aria-labelledby="exemplos-t">
-  <div class="wrap">
-    <h2 id="exemplos-t">Sites que eu fiz</h2>
-    <p class="lead">Clique para abrir e navegar. O CNH Já é uma plataforma no ar. Os outros dois são exemplos com negócios fictícios, feitos para mostrar como ficaria o site de uma clínica ou consultório.</p>
-    <div class="cases">
-      <a class="case" href="https://cnhja.gabrielscarpat.workers.dev/" target="_blank" rel="noopener">
-        <img src="portfolio/cnhja.jpg" alt="Topo do site CNH Já, com o título Tire sua CNH com um instrutor autônomo perto de você" width="960" height="600" loading="lazy">
-        <span class="case-t">CNH Já</span>
-        <span class="case-d">Plataforma para encontrar instrutor de direção</span>
-      </a>
-      <a class="case" href="https://heitormarquessilva.github.io/exemplo-veterinaria/" target="_blank" rel="noopener">
-        <img src="portfolio/veterinaria.jpg" alt="Topo do site da Garapa Veterinária, com foto de uma tutora fazendo carinho em um gato" width="960" height="600" loading="lazy">
-        <span class="case-t">Garapa Veterinária</span>
-        <span class="case-d">Clínica veterinária, exemplo fictício</span>
-      </a>
-      <a class="case" href="https://heitormarquessilva.github.io/exemplo-saude/" target="_blank" rel="noopener">
-        <img src="portfolio/saude.jpg" alt="Topo do site da Odontologia Cadeira Laranja, com foto de um consultório odontológico" width="960" height="600" loading="lazy">
-        <span class="case-t">Odontologia Cadeira Laranja</span>
-        <span class="case-d">Consultório odontológico, exemplo fictício</span>
-      </a>
-    </div>
-    <a class="btn cases-cta" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Vi%20os%20seus%20exemplos%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero um site assim</a>
-  </div>
-</section>
+<section class="escura" id="exemplos" aria-labelledby="exemplos-t"><div class="wrap">
+  <h2 id="exemplos-t">Sites que eu fiz</h2>
+  <p>O CNH Já é uma plataforma no ar. Os outros dois são exemplos com negócios fictícios, feitos para mostrar como ficaria o site de uma clínica ou consultório. Role dentro das telas para ver cada site inteiro.</p>
+    <article class="obra">
+      <div class="vitrine">
+        <div class="janela">
+          <div class="barra"><i></i><i></i><i></i><span translate="no">CNH Já</span></div>
+          <div class="rola" tabindex="0" role="group" aria-label="CNH Já no computador, role para ver o site"><a href="https://cnhja.gabrielscarpat.workers.dev/" target="_blank" rel="noopener" tabindex="-1"><img src="portfolio/cnhja-computador.webp" srcset="portfolio/cnhja-computador-800.webp 800w, portfolio/cnhja-computador.webp 1200w" sizes="(max-width:900px) 60vw, 560px" alt="Site CNH Já inteiro: busca de instrutores, os 3 passos e o mapa por região" width="1200" height="2122" loading="lazy"></a></div>
+        </div>
+        <div class="celular" style="--fundo:#eef1f0"><div class="rola" tabindex="0" role="group" aria-label="CNH Já no celular, role para ver o site"><a href="https://cnhja.gabrielscarpat.workers.dev/" target="_blank" rel="noopener" tabindex="-1"><img src="portfolio/cnhja-celular.webp" alt="O mesmo site na versão de celular" width="390" height="2558" loading="lazy"></a></div></div>
+      </div>
+      <div><h3>CNH Já</h3><p>Plataforma para encontrar instrutor de direção</p><a class="link" href="https://cnhja.gabrielscarpat.workers.dev/" target="_blank" rel="noopener" aria-label="Abrir o site CNH Já">Abrir o site</a></div>
+    </article>
+    <article class="obra">
+      <div class="vitrine">
+        <div class="janela">
+          <div class="barra"><i></i><i></i><i></i><span translate="no">Garapa Veterinária</span></div>
+          <div class="rola" tabindex="0" role="group" aria-label="Garapa Veterinária no computador, role para ver o site"><a href="https://heitormarquessilva.github.io/exemplo-veterinaria/" target="_blank" rel="noopener" tabindex="-1"><img src="portfolio/veterinaria-computador.webp" srcset="portfolio/veterinaria-computador-800.webp 800w, portfolio/veterinaria-computador.webp 1200w" sizes="(max-width:900px) 60vw, 560px" alt="Site da Garapa Veterinária inteiro: foto de um gato, serviços, horários e mapa" width="1200" height="2970" loading="lazy"></a></div>
+        </div>
+        <div class="celular" style="--fundo:#edf3ef"><div class="rola" tabindex="0" role="group" aria-label="Garapa Veterinária no celular, role para ver o site"><a href="https://heitormarquessilva.github.io/exemplo-veterinaria/" target="_blank" rel="noopener" tabindex="-1"><img src="portfolio/veterinaria-celular.webp" alt="O mesmo site na versão de celular" width="390" height="4709" loading="lazy"></a></div></div>
+      </div>
+      <div><h3>Garapa Veterinária</h3><p>Clínica veterinária, exemplo fictício</p><a class="link" href="https://heitormarquessilva.github.io/exemplo-veterinaria/" target="_blank" rel="noopener" aria-label="Abrir o site Garapa Veterinária">Abrir o site</a></div>
+    </article>
+    <article class="obra">
+      <div class="vitrine">
+        <div class="janela">
+          <div class="barra"><i></i><i></i><i></i><span translate="no">Odontologia Cadeira Laranja</span></div>
+          <div class="rola" tabindex="0" role="group" aria-label="Odontologia Cadeira Laranja no computador, role para ver o site"><a href="https://heitormarquessilva.github.io/exemplo-saude/" target="_blank" rel="noopener" tabindex="-1"><img src="portfolio/saude-computador.webp" srcset="portfolio/saude-computador-800.webp 800w, portfolio/saude-computador.webp 1200w" sizes="(max-width:900px) 60vw, 560px" alt="Site da Odontologia Cadeira Laranja inteiro: foto do consultório, tratamentos, horários e dúvidas" width="1200" height="2865" loading="lazy"></a></div>
+        </div>
+        <div class="celular" style="--fundo:#f1efeb"><div class="rola" tabindex="0" role="group" aria-label="Odontologia Cadeira Laranja no celular, role para ver o site"><a href="https://heitormarquessilva.github.io/exemplo-saude/" target="_blank" rel="noopener" tabindex="-1"><img src="portfolio/saude-celular.webp" alt="O mesmo site na versão de celular" width="390" height="3899" loading="lazy"></a></div></div>
+      </div>
+      <div><h3>Odontologia Cadeira Laranja</h3><p>Consultório odontológico, exemplo fictício</p><a class="link" href="https://heitormarquessilva.github.io/exemplo-saude/" target="_blank" rel="noopener" aria-label="Abrir o site Odontologia Cadeira Laranja">Abrir o site</a></div>
+    </article>
+    <a class="btn" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Vi%20os%20seus%20exemplos%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero um site assim</a>
+</div></section>
 
-<section id="como" aria-labelledby="como-t">
-  <div class="wrap">
+<section id="como" aria-labelledby="como-t"><div class="wrap par alto">
+  <div class="preso">
     <h2 id="como-t">Como funciona</h2>
-    <ol class="steps">
-      <li><h3>A gente conversa</h3><p>Pelo WhatsApp ou pessoalmente. Antes de você decidir, eu te mostro uma prévia do site do seu negócio.</p></li>
-      <li><h3>Eu monto o site</h3><p>Textos, fotos, mapa, Google e botão de WhatsApp. Você aprova e pede os ajustes que quiser.</p></li>
-      <li><h3>Seu site entra no ar</h3><p>Com endereço próprio, e eu continuo cuidando dele: trocar horário, preço ou foto é só me mandar mensagem.</p></li>
-    </ol>
+    <div class="forma" data-forma="passo1"></div>
   </div>
-</section>
+  <ol class="passos">
+    <li><div><h3>A gente conversa</h3><p>Pelo WhatsApp ou pessoalmente. Antes de você decidir, eu te mostro uma prévia do site do seu negócio.</p></div></li>
+    <li><div><h3>Eu monto o site</h3><p>Textos, fotos, mapa, Google e botão de WhatsApp. Você aprova e pede os ajustes que quiser.</p></div></li>
+    <li><div><h3>Seu site entra no ar</h3><p>Com endereço próprio, e eu continuo cuidando dele: trocar horário, preço ou foto é só me mandar mensagem.</p></div></li>
+  </ol>
+</div></section>
 
-<section class="about" id="sobre" aria-labelledby="sobre-t">
-  <div class="wrap">
-    <div class="photo" aria-hidden="true">HS</div>
-    <div>
-      <h2 id="sobre-t">Prazer, sou o Heitor</h2>
-      <p>Sou de Belo Horizonte e crio sites para negócios daqui. Comecei porque vi muito lugar bom, com centenas de avaliações no Google, perdendo cliente por não ter um site.</p>
-      <p>Você fala direto comigo, do primeiro contato até depois do site no ar.</p>
-    </div>
+<section id="sobre" aria-labelledby="sobre-t"><div class="wrap par sobre">
+  <div class="forma redonda" data-forma="hs"></div>
+  <div>
+    <h2 id="sobre-t">Prazer, sou o Heitor</h2>
+    <p class="grande">Sou de Belo Horizonte e crio sites para negócios daqui. Comecei porque vi muito lugar bom, com centenas de avaliações no Google, perdendo cliente por não ter um site.</p>
+    <p>Você fala direto comigo, do primeiro contato até depois do site no ar.</p>
   </div>
-</section>
+</div></section>
 
-<section id="orcamento" aria-labelledby="orcamento-t">
-  <div class="wrap quote">
-    <div>
-      <h2 id="orcamento-t">Cada site tem o seu preço</h2>
-      <p class="lead">Não trabalho com pacote pronto. O valor depende do que o seu negócio precisa e do trabalho que o site vai dar. O que mais pesa:</p>
-      <ul class="factors">
-        <li><b>Quantas páginas</b> o site vai ter</li>
-        <li><b>Quanto conteúdo</b> eu preciso escrever, como serviços, especialidades e equipe</li>
-        <li><b>Fotos e galeria</b> de trabalhos</li>
-        <li><b>Recursos extras</b>, como agendamento ou cardápio</li>
-      </ul>
-    </div>
-    <div class="quote-box">
-      <h3>Como pedir seu orçamento</h3>
-      <p>Me manda uma mensagem contando o que é o seu negócio. Eu te respondo com uma prévia e o valor fechado, antes de você decidir qualquer coisa. Você paga metade no começo e metade quando receber o site.</p>
-      <a class="btn" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Quero%20um%20or%C3%A7amento%20para%20o%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
-    </div>
+<section id="orcamento" aria-labelledby="orcamento-t"><div class="wrap par alto">
+  <h2 id="orcamento-t">Cada site tem o seu preço</h2>
+  <div>
+    <p>Não trabalho com pacote pronto. O valor depende do que o seu negócio precisa. O que mais pesa:</p>
+    <ul class="fatores"><li><b>Quantas páginas</b> o site vai ter</li><li><b>Quanto conteúdo</b> eu preciso escrever, como serviços, especialidades e equipe</li><li><b>Fotos e galeria</b> de trabalhos</li><li><b>Recursos extras</b>, como agendamento ou cardápio</li></ul>
+    <p>Você recebe uma prévia e o valor fechado antes de decidir qualquer coisa. Paga metade no começo e metade quando receber o site.</p>
+    <a class="btn" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Quero%20um%20or%C3%A7amento%20para%20o%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
   </div>
-</section>
+</div></section>
 
-<section class="faq" aria-labelledby="faq-t">
-  <div class="wrap">
-    <h2 id="faq-t">Perguntas frequentes</h2>
+<section aria-labelledby="faq-t"><div class="wrap par alto">
+  <h2 id="faq-t">Perguntas frequentes</h2>
+  <div>
     <details><summary>Eu já tenho Instagram. Preciso de site?</summary><p>O Instagram funciona pra quem já te segue. O site é o que aparece quando alguém procura “dentista na Pampulha” no Google. Um completa o outro.</p></details>
     <details><summary>Quanto tempo leva pra ficar pronto?</summary><p>Na maioria dos casos, de 7 a 15 dias depois que eu recebo as informações e fotos.</p></details>
     <details><summary>Como funciona o pagamento?</summary><p>Você recebe o valor fechado antes de começar, sem taxa escondida. Paga metade para eu começar e a outra metade só quando receber o site pronto. A manutenção depois que o site entra no ar é combinada com você.</p></details>
   </div>
-</section>
+</div></section>
 
-<section class="final" aria-labelledby="final-t">
-  <div class="wrap">
+<section class="fim" aria-labelledby="final-t"><div class="wrap par">
+  <div>
     <h2 id="final-t">Quer ver como ficaria o site do seu negócio?</h2>
     <p>Me chama no WhatsApp. Eu monto uma prévia e te mostro, sem compromisso.</p>
     <a class="btn" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Quero%20ver%20uma%20pr%C3%A9via%20do%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir minha prévia</a>
   </div>
-</section>
+  <div class="forma" data-forma="balao"></div>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Heitor Silva Sites, Belo Horizonte (MG)</span>
-    <ul>
-      <li><a href="https://wa.me/5531983663689" target="_blank" rel="noopener">(31) 98366-3689</a></li>
-      <li><a href="https://instagram.com/heitor_marques_silva" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="https://www.linkedin.com/in/heitor-marques-silva-66ba98379/" target="_blank" rel="noopener">LinkedIn</a></li>
-    </ul>
-  </div>
-</footer>
-
-<a class="wa-float" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener" aria-label="Conversar com o Heitor no WhatsApp">
-  <svg aria-hidden="true"><use href="#wa"/></svg>
-</a>
-
-<script src="script.js?v=4" defer></script>
+<footer><div class="wrap">
+  <span>© 2026 Heitor Silva Sites, Belo Horizonte (MG)</span>
+  <ul><li><a href="https://wa.me/5531983663689" target="_blank" rel="noopener">(31) 98366-3689</a></li><li><a href="https://instagram.com/heitor_marques_silva" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/in/heitor-marques-silva-66ba98379/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+</div></footer>
+<a class="flutua" href="https://wa.me/5531983663689?text=Ol%C3%A1%20Heitor!%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener" aria-label="Conversar com o Heitor no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<script src="script.js?v=5" defer></script>
 </body>
 </html>
