@@ -124,7 +124,14 @@
       c.quadraticCurveTo(x - r * 0.55, y + r * 1.15, x + r * Math.cos(Math.PI * 0.86), y + r * Math.sin(Math.PI * 0.86));
       c.fill();
       c.globalCompositeOperation = 'destination-out';
-      c.beginPath(); c.arc(x, y, r * 0.42, 0, 7); c.fill();
+      // estrela vazada no meio, igual à da logo; o traço arredonda as pontas
+      c.lineJoin = 'round'; c.lineWidth = r * 0.2;
+      c.beginPath();
+      for (var i = 0; i < 10; i++) {
+        var raio = r * (i % 2 ? 0.27 : 0.64), a = i * Math.PI / 5;
+        c.lineTo(x + raio * Math.sin(a), y + r * 0.04 - raio * Math.cos(a));
+      }
+      c.closePath(); c.fill(); c.stroke();
     },
     numero: function (c, w, h) {
       c.font = '800 ' + (w * 0.48) + 'px "Bricolage Grotesque", sans-serif';
