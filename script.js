@@ -36,7 +36,8 @@
     var cursor = document.createElement('span');
     cursor.className = 'cursor';
     cursor.setAttribute('aria-hidden', 'true');
-    q.setAttribute('aria-label', frase);
+    q.setAttribute('role', 'img');
+    q.setAttribute('aria-label', 'Busca no Google: ' + frase);
     textoNo.textContent = '';
     q.appendChild(cursor);
     resultados.forEach(function (li) { li.classList.add('oculto'); });
@@ -75,13 +76,13 @@
   var barras = Array.prototype.map.call(lista.querySelectorAll('li'), function (li) {
     var f = li.querySelector('.f'), n = li.querySelector('.n');
     var valor = parseInt(n.textContent, 10);
-    f.style.width = '0';
+    f.style.transform = 'translateX(-100%)';
     n.textContent = '0%';
     return { f: f, n: n, valor: valor };
   });
 
   function animar(b) {
-    b.f.style.width = b.valor + '%';
+    b.f.style.transform = 'none';
     var inicio = performance.now();
     (function passo(agora) {
       var p = Math.min(1, (agora - inicio) / 1000);
